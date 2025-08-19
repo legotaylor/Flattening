@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "flattening",
+	"version": "1.0",
+	"name": "Flattening",
+	"description": "Adds hooks for block and item registration.",
+	"authors": [
+		"dannytaylor"
+	],
+	"contact": {
+		"sources": "https://github.com/BetaFest/flattening"
+	},
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+    "init": [
+      "dev.dannytaylor.betafest.flattening.client.FlatteningClient"
+    ]
+	},
+	"mixins": [
+	],
+	"depends": {
+		"fabricloader": "*",
+		"minecraft": "1.0.0-beta.7.3",
+		"osl-entrypoints": ">=0.4.0"
+	}
+}
